@@ -1,0 +1,6 @@
+{
+  "name": "PULSE — Real-Time Cultural Response Agent",
+  "description": "An operational decision console for Unilever brand managers to evaluate, score, risk-audit, and route real-time cultural signals into brand actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
